@@ -14,7 +14,7 @@ decorator==5.2.1
 emcee==3.1.6
 et_xmlfile==2.0.0
 executing==2.2.0
-fonttools==4.58.4
+fonttools==4.61.0
 geographiclib==2.0
 geopy==2.4.1
 gstools==1.7.0
