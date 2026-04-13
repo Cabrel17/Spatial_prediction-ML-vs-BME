@@ -43,7 +43,7 @@ openpyxl==3.1.5
 packaging==25.0
 pandas==2.3.0
 parso==0.8.4
-pillow==11.2.1
+pillow==12.2.0
 platformdirs==4.3.8
 prompt_toolkit==3.0.51
 psutil==7.0.0
